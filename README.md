@@ -4,7 +4,7 @@
 
 **Pick iOS open-source libraries by data, for people and for AI coding agents.**
 
-Every library shows the same facts: stars, latest release, last commit, minimum iOS, Swift tools version, Swift language mode and issue reply rate. The top pick in each category comes from a fixed rule. Data refreshed **2026-11-23** and every week by GitHub Actions.
+Every library shows the same facts: stars, latest release, last commit, minimum iOS, Swift tools version, Swift language mode and issue reply rate. The top pick in each category comes from a fixed rule. Data refreshed **2026-11-30** and every week by GitHub Actions.
 
 ## For agents
 
@@ -23,7 +23,7 @@ Agents can also read the data directly: [`catalog.json`](catalog.json) · [`llms
 - **🏆 Top pick** = the most-starred 🟢/🟡 entry in its category. Add-ons of another entry are not ranked. Categories of provider SDKs (backend, payments, analytics, crash reporting, sign-in) are *not ranked*: pick by service.
 - **Min iOS** and **Swift tools** come from `Package.swift` at the latest release tag (or the highest version tag when the release tag is not a version number; otherwise the default branch).
 - **Swift mode** is the language mode the library's own targets build in, read with `swift package dump-package` (Swift 6.4.2): `6` · `5` · `6/5` (some targets each) · `strict` = Swift 5 mode with complete concurrency checking. Only targets with Swift sources count, so ObjC/C-only libraries show `ObjC/C`; `—` = not a Swift package or not readable. It does not change your app's mode; `6` means the library's API was checked for data races, so Swift 6 code that uses it needs fewer `@preconcurrency` workarounds.
-- **Issue replies** = share of issues from outside the project, opened 2025-10-24 to 2026-10-24, that a maintainer answered or closed (latest 100 per repo; bots do not count). Fewer than 5 issues shows the raw count, e.g. `0/2`; `off` = issues disabled. Shown for information, not used for the top pick.
+- **Issue replies** = share of issues from outside the project, opened 2025-10-31 to 2026-10-31, that a maintainer answered or closed (latest 100 per repo; bots do not count). Fewer than 5 issues shows the raw count, e.g. `0/2`; `off` = issues disabled. Shown for information, not used for the top pick.
 - `*` after a Swift mode or issue value = it could not be read this time, so the last value read is kept; `swift_mode_checked` and `issues_checked` in catalog.json give its date.
 - **Apple native** lists the system API for the same job and its minimum OS.
 - Categories and descriptions are written by hand and only say what a project does. Notes quote a source. Status and rank are computed by [`scripts/build.py`](scripts/build.py).
@@ -77,7 +77,7 @@ Apple native: `URLSessionWebSocketTask` (iOS 13)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| ⚪ | [Starscream](https://github.com/daltoniam/Starscream) | 8.6k | 2024-03 | 2024-03 | — | 5.3 | 5 | 0/2 | WebSocket client. |
+| ⚪ | [Starscream](https://github.com/daltoniam/Starscream) | 8.6k | 2024-03 | 2024-03 | — | 5.3 | 5 | 0/1 | WebSocket client. |
 
 ### Network reachability
 
@@ -93,10 +93,10 @@ Apple native: `AsyncImage` (iOS 15)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[SDWebImage](https://github.com/SDWebImage/SDWebImage)** | 25.6k | 2026-02 | 2026-04 | 9 | 5.3 | ObjC/C | 33% | Image downloader and cache, with coders for animated WebP, AVIF and HEIC. |
-| 🟢 | [Kingfisher](https://github.com/onevcat/Kingfisher) | 24.4k | 2026-11 | 2026-11 | 15 | 6.2 | 5 | 90% | Downloads and caches remote images for UIKit and SwiftUI. |
+| 🏆 | **[SDWebImage](https://github.com/SDWebImage/SDWebImage)** | 25.6k | 2026-02 | 2026-04 | 9 | 5.3 | ObjC/C | 30% | Image downloader and cache, with coders for animated WebP, AVIF and HEIC. |
+| 🟢 | [Kingfisher](https://github.com/onevcat/Kingfisher) | 24.4k | 2026-11 | 2026-11 | 15 | 6.2 | 5 | 89% | Downloads and caches remote images for UIKit and SwiftUI. |
 | 🟢 | [Nuke](https://github.com/kean/Nuke) | 8.7k | 2026-11 | 2026-11 | 16 | 6.4 | 6 | 100% | Image loading pipeline with caching, prefetching and progressive decoding. |
-| 🟡 | [SDWebImageSwiftUI](https://github.com/SDWebImage/SDWebImageSwiftUI) | 2.6k | 2025-11 | 2026-02 | 14 | 5.3 | 5 | 1/3 | SwiftUI views for SDWebImage. |
+| 🟡 | [SDWebImageSwiftUI](https://github.com/SDWebImage/SDWebImageSwiftUI) | 2.6k | 2025-11 | 2026-02 | 14 | 5.3 | 5 | 0/2 | SwiftUI views for SDWebImage. |
 
 ### Local database
 
@@ -104,7 +104,7 @@ Apple native: `SwiftData` (iOS 17) · `Core Data` (iOS 3)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[realm-swift](https://github.com/realm/realm-swift)** | 16.6k | 2026-09 | 2026-09 | 12 | 6.2.1 | 6 | 30% | Object database for mobile. |
+| 🏆 | **[realm-swift](https://github.com/realm/realm-swift)** | 16.6k | 2026-09 | 2026-09 | 12 | 6.2.1 | 6 | 26% | Object database for mobile. |
 | 🟢 | [SQLite.swift](https://github.com/stephencelis/SQLite.swift) | 10.2k | 2026-10 | 2026-10 | 15 | 6.1 | 6 | 89% | Swift layer over SQLite3 with typed query expressions. |
 | 🟢 | [GRDB.swift](https://github.com/groue/GRDB.swift) | 8.8k | 2026-11 | 2026-11 | 13 | 6.1 | 6 | 100% | SQLite toolkit with migrations, record types and database observation. |
 | 🟢 | [sqlite-data](https://github.com/pointfreeco/sqlite-data) | 2.0k | 2026-11 | 2026-11 | 16 | 6.4 | 6 | 76% | SwiftData-style models and queries on SQLite (GRDB), with CloudKit synchronization. |
@@ -136,9 +136,9 @@ Apple native: `UserDefaults` (iOS 2) · `@AppStorage` (iOS 14)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[Swinject](https://github.com/Swinject/Swinject)** | 6.7k | 2025-09 | 2025-09 | 12 | 6.0.0 | 6 | 0/3 | Dependency injection container. |
-| 🟢 | [Factory](https://github.com/hmlongco/Factory) | 2.9k | 2026-11 | 2026-11 | 15 | 6.1 | 6 | 86% | Container-based dependency injection. |
-| 🟢 | [swift-dependencies](https://github.com/pointfreeco/swift-dependencies) | 2.2k | 2026-10 | 2026-10 | 15 | 6.4 | 6 | 88% | Dependency management modelled on SwiftUI's environment. |
+| 🏆 | **[Swinject](https://github.com/Swinject/Swinject)** | 6.7k | 2025-09 | 2026-11 | 12 | 6.0.0 | 6 | 0/3 | Dependency injection container. |
+| 🟢 | [Factory](https://github.com/hmlongco/Factory) | 2.9k | 2026-11 | 2026-11 | 15 | 6.1 | 6 | 91% | Container-based dependency injection. |
+| 🟢 | [swift-dependencies](https://github.com/pointfreeco/swift-dependencies) | 2.2k | 2026-10 | 2026-10 | 15 | 6.4 | 6 | 86% | Dependency management modelled on SwiftUI's environment. |
 | ⚪ | [needle](https://github.com/uber/needle) | 2.0k | 2024-09 | 2026-04 | — | 5.10 | 5 | 0/1 | Compile-time checked dependency injection with a hierarchical component tree. |
 
 > **Note** · needle: README: needs both the NeedleFoundation framework and the needle code generator executable (installable with Homebrew). ([source](https://github.com/uber/needle#installation))
@@ -149,7 +149,7 @@ Apple native: `Observation (@Observable)` (iOS 17)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture)** | 15.0k | 2026-08 | 2026-11 | 16 | 6.4 | 6 | 79% | Unidirectional architecture for state, actions, effects and testing. |
+| 🏆 | **[swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture)** | 15.0k | 2026-08 | 2026-11 | 16 | 6.4 | 6 | 81% | Unidirectional architecture for state, actions, effects and testing. |
 | 🟢 | [RIBs-iOS](https://github.com/uber/RIBs-iOS) | 194 | 2026-07 | 2026-07 | 15 | 5.5 | 5 | 0/3 | Router-Interactor-Builder architecture that composes an app from a tree of modules (RIBs). |
 
 > **Note** · RIBs-iOS: Package.swift: the RIBs library depends on RxSwift and RxRelay. The Android implementation lives in uber/RIBs. ([source](https://github.com/uber/RIBs-iOS/blob/main/Package.swift))
@@ -161,7 +161,7 @@ Apple native: `NavigationStack` (iOS 16)
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
 | 🏆 | **[swift-navigation](https://github.com/pointfreeco/swift-navigation)** | 2.3k | 2026-08 | 2026-08 | 15 | 6.4 | 6 | 43% | State-driven navigation tools for SwiftUI, UIKit and AppKit. |
-| 🟡 | [FlowStacks](https://github.com/johnpatrickmorgan/FlowStacks) | 972 | 2025-08 | 2025-10 | 14 | 5.10 | 5 | 0/4 | Coordinator-style SwiftUI navigation: push and present state hoisted into a routes array. |
+| 🟡 | [FlowStacks](https://github.com/johnpatrickmorgan/FlowStacks) | 971 | 2025-08 | 2025-10 | 14 | 5.10 | 5 | 0/4 | Coordinator-style SwiftUI navigation: push and present state hoisted into a routes array. |
 | ⚪ | [XCoordinator](https://github.com/QuickBirdEng/XCoordinator) | 2.4k | 2023-02 | 2023-02 | 9 | 5.1 | 5 | 0/0 | Coordinator-pattern navigation for UIKit, with typed routes per coordinator. |
 
 ### URL routing
@@ -181,14 +181,14 @@ Apple native: `os.Logger` (iOS 14)
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
 | 🏆 | **[CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack)** | 13.3k | 2026-09 | 2026-11 | 15 | 6.4 | 6 | 4/4 | Logging framework with file logging and rotation. |
-| 🟡 | [SwiftyBeaver](https://github.com/SwiftyBeaver/SwiftyBeaver) | 6.0k | — | 2024-11 | — | 5.0 | 5 | 2/2 | Logging with console, file and cloud destinations. |
 | 🟢 | [swift-log](https://github.com/apple/swift-log) | 4.1k | 2026-11 | 2026-11 | — | 6.2 | 6 | 86% | Logging API package for Swift on all platforms. |
+| ⚪ | [SwiftyBeaver](https://github.com/SwiftyBeaver/SwiftyBeaver) | 6.0k | — | 2024-11 | — | 5.0 | 5 | 2/2 | Logging with console, file and cloud destinations. |
 
 ### Network & log inspector
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[Pulse](https://github.com/kean/Pulse)** | 7.3k | 2026-06 | 2026-10 | 15 | 5.10 | 5 | 40% | In-app viewer for network requests and logs. |
+| 🏆 | **[Pulse](https://github.com/kean/Pulse)** | 7.3k | 2026-06 | 2026-10 | 15 | 5.10 | 5 | 33% | In-app viewer for network requests and logs. |
 
 ### Crash reporting
 
@@ -198,8 +198,8 @@ Apple native: `MetricKit MXCrashDiagnostic` (iOS 14) · `Xcode Organizer crash r
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 93% | Firebase SDK; includes Crashlytics. |
-| 🟢 | [sentry-cocoa](https://github.com/getsentry/sentry-cocoa) | 1.1k | 2026-11 | 2026-11 | 15 | 6.0 | 5 | 100% | Sentry SDK: crash reporting, error tracking and performance tracing. |
+| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 88% | Firebase SDK; includes Crashlytics. |
+| 🟢 | [sentry-cocoa](https://github.com/getsentry/sentry-cocoa) | 1.1k | 2026-11 | 2026-11 | 15 | 6.0 | 5 | 94% | Sentry SDK: crash reporting, error tracking and performance tracing. |
 
 ### Product analytics
 
@@ -207,9 +207,9 @@ Apple native: `MetricKit MXCrashDiagnostic` (iOS 14) · `Xcode Organizer crash r
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 93% | Firebase SDK; includes Google Analytics for Firebase. |
-| 🟢 | [SwiftSDK](https://github.com/TelemetryDeck/SwiftSDK) | 230 | 2026-08 | 2026-08 | 12 | 5.9 | 5 strict | 85% | TelemetryDeck analytics SDK. |
-| 🟢 | [posthog-ios](https://github.com/PostHog/posthog-ios) | 120 | 2026-11 | 2026-11 | 15 | 6.2 | 5 | 88% | PostHog SDK: product analytics, feature flags and session replay. |
+| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 88% | Firebase SDK; includes Google Analytics for Firebase. |
+| 🟢 | [SwiftSDK](https://github.com/TelemetryDeck/SwiftSDK) | 230 | 2026-08 | 2026-08 | 12 | 5.9 | 5 strict | 80% | TelemetryDeck analytics SDK. |
+| 🟢 | [posthog-ios](https://github.com/PostHog/posthog-ios) | 120 | 2026-11 | 2026-11 | 15 | 6.2 | 5 | 90% | PostHog SDK: product analytics, feature flags and session replay. |
 
 ## Accounts & payments
 
@@ -222,7 +222,7 @@ Apple native: `StoreKit 2` (iOS 15)
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
 | 🟢 | [purchases-ios](https://github.com/RevenueCat/purchases-ios) | 3.1k | 2026-11 | 2026-11 | 13 | 5.9 | 5 | 79% | RevenueCat SDK: purchases and subscriptions with server-side receipt validation and paywalls. |
-| 🟢 | [AdaptySDK-iOS](https://github.com/adaptyteam/AdaptySDK-iOS) | 499 | 2026-11 | 2026-11 | 15 | 6.2 | 6 | 94% | Adapty SDK: purchases and subscriptions with paywall A/B testing. |
+| 🟢 | [AdaptySDK-iOS](https://github.com/adaptyteam/AdaptySDK-iOS) | 499 | 2026-11 | 2026-11 | 15 | 6.2 | 6 | 93% | Adapty SDK: purchases and subscriptions with paywall A/B testing. |
 
 ### Third-party sign-in
 
@@ -232,8 +232,8 @@ Apple native: `Sign in with Apple (AuthenticationServices)` (iOS 13) · `Passkey
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🟢 | [GoogleSignIn-iOS](https://github.com/google/GoogleSignIn-iOS) | 760 | 2026-10 | 2026-11 | 15 | 6.0 | 6 | 71% | Sign in with Google. |
-| 🟢 | [Auth0.swift](https://github.com/auth0/Auth0.swift) | 467 | 2026-11 | 2026-11 | 15 | 6.0 | 6 | 85% | Auth0 authentication SDK. |
+| 🟢 | [GoogleSignIn-iOS](https://github.com/google/GoogleSignIn-iOS) | 762 | 2026-10 | 2026-11 | 15 | 6.0 | 6 | 72% | Sign in with Google. |
+| 🟢 | [Auth0.swift](https://github.com/auth0/Auth0.swift) | 468 | 2026-11 | 2026-11 | 15 | 6.0 | 6 | 85% | Auth0 authentication SDK. |
 
 ### Backend as a service
 
@@ -241,8 +241,8 @@ Apple native: `Sign in with Apple (AuthenticationServices)` (iOS 13) · `Passkey
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 93% | Firebase SDK: Firestore, Auth, Storage, Functions and more. |
-| 🟢 | [supabase-swift](https://github.com/supabase/supabase-swift) | 1.3k | 2026-11 | 2026-11 | 16 | 6.1 | 6/5 | 82% | Supabase SDK: Postgres database, auth, storage and realtime. |
+| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 88% | Firebase SDK: Firestore, Auth, Storage, Functions and more. |
+| 🟢 | [supabase-swift](https://github.com/supabase/supabase-swift) | 1.3k | 2026-11 | 2026-11 | 16 | 6.1 | 6/5 | 83% | Supabase SDK: Postgres database, auth, storage and realtime. |
 
 ## User interface
 
@@ -252,7 +252,7 @@ Apple native: `NSLayoutAnchor` (iOS 9)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[SnapKit](https://github.com/SnapKit/SnapKit)** | 20.3k | 2026-05 | 2026-07 | 14 | 6.0 | 5 | 62% | DSL for Auto Layout constraints in code. |
+| 🏆 | **[SnapKit](https://github.com/SnapKit/SnapKit)** | 20.3k | 2026-05 | 2026-07 | 14 | 6.0 | 5 | 57% | DSL for Auto Layout constraints in code. |
 
 ### SwiftUI component collections
 
@@ -272,7 +272,7 @@ Apple native: `fullScreenCover` (iOS 14)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[PopupView](https://github.com/exyte/PopupView)** | 4.1k | — | 2026-11 | 17 | 6.0 | 6 | 100% | Toasts, popups and floating sheets for SwiftUI. |
+| 🏆 | **[PopupView](https://github.com/exyte/PopupView)** | 4.1k | — | 2026-11 | 17 | 6.0 | 6 | 94% | Toasts, popups and floating sheets for SwiftUI. |
 
 ### Animation playback
 
@@ -280,8 +280,8 @@ Apple native: `PhaseAnimator / KeyframeAnimator` (iOS 17)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[lottie-ios](https://github.com/airbnb/lottie-ios)** | 26.9k | 2026-06 | 2026-10 | 13 | 6.0 | 5 | 47% | Plays Lottie (After Effects) animations. |
-| 🟢 | [rive-ios](https://github.com/rive-app/rive-ios) | 863 | 2026-11 | 2026-11 | 14 | 5.10 | ObjC/C | 80% | Plays Rive animations with state machines. |
+| 🏆 | **[lottie-ios](https://github.com/airbnb/lottie-ios)** | 27.0k | 2026-06 | 2026-11 | 13 | 6.0 | 5 | 48% | Plays Lottie (After Effects) animations. |
+| 🟢 | [rive-ios](https://github.com/rive-app/rive-ios) | 863 | 2026-11 | 2026-11 | 14 | 5.10 | ObjC/C | 82% | Plays Rive animations with state machines. |
 
 ### Charts
 
@@ -297,7 +297,7 @@ Apple native: `AttributedString(markdown:)` (iOS 15)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[textual](https://github.com/gonzalezreal/textual)** | 926 | 2026-06 | 2026-06 | 18 | 6.0 | 6 | 30% | Renders Markdown and rich text in SwiftUI. |
+| 🏆 | **[textual](https://github.com/gonzalezreal/textual)** | 928 | 2026-06 | 2026-06 | 18 | 6.0 | 6 | 30% | Renders Markdown and rich text in SwiftUI. |
 | ⚪ | [swift-markdown-ui](https://github.com/gonzalezreal/swift-markdown-ui) | 3.9k | 2024-10 | 2025-12 | 15 | 5.6 | 5 | 0/4 | Renders Markdown in SwiftUI. |
 
 > **Note** · swift-markdown-ui: README: "MarkdownUI is in maintenance mode. New development is happening in Textual." ([source](https://github.com/gonzalezreal/swift-markdown-ui#readme))
@@ -336,13 +336,13 @@ Apple native: `AsyncSequence / AsyncStream (back-deployed to iOS 13 with Xcode 1
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-collections](https://github.com/apple/swift-collections)** | 4.6k | 2026-11 | 2026-11 | — | 6.4 | 6/5 | 97% | Deque, OrderedSet, OrderedDictionary, Heap and more. |
+| 🏆 | **[swift-collections](https://github.com/apple/swift-collections)** | 4.6k | 2026-11 | 2026-11 | — | 6.4 | 6/5 | 95% | Deque, OrderedSet, OrderedDictionary, Heap and more. |
 
 ### Sequence algorithms
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-algorithms](https://github.com/apple/swift-algorithms)** | 6.3k | 2025-02 | 2026-11 | — | 5.7 | 5 | 57% | Sequence and collection algorithms (chunks, windows, uniqued, ...). |
+| 🏆 | **[swift-algorithms](https://github.com/apple/swift-algorithms)** | 6.3k | 2025-02 | 2026-11 | — | 5.7 | 5 | 67% | Sequence and collection algorithms (chunks, windows, uniqued, ...). |
 
 ### JSON
 
@@ -359,13 +359,13 @@ Apple native: `CryptoKit` (iOS 13)
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
 | 🏆 | **[CryptoSwift](https://github.com/krzyzanowskim/CryptoSwift)** | 10.6k | 2026-04 | 2026-08 | 11 | 5.6 | 5 | off | Crypto algorithms implemented in Swift. |
-| 🟢 | [swift-crypto](https://github.com/apple/swift-crypto) | 1.7k | 2026-11 | 2026-11 | — | 6.2 | 6 | 86% | Open-source implementation of the CryptoKit API, including Linux. |
+| 🟢 | [swift-crypto](https://github.com/apple/swift-crypto) | 1.7k | 2026-11 | 2026-11 | — | 6.2 | 6 | 94% | Open-source implementation of the CryptoKit API, including Linux. |
 
 ### Protocol Buffers
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-protobuf](https://github.com/apple/swift-protobuf)** | 5.0k | 2026-11 | 2026-11 | — | 6.2 | 6 | 100% | Protocol Buffers runtime and code generator for Swift. |
+| 🏆 | **[swift-protobuf](https://github.com/apple/swift-protobuf)** | 5.0k | 2026-11 | 2026-11 | — | 6.2 | 6 | 95% | Protocol Buffers runtime and code generator for Swift. |
 
 ## Testing
 
@@ -395,13 +395,13 @@ Apple native: `Swift Testing #expect / #require` (Xcode 16)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-custom-dump](https://github.com/pointfreeco/swift-custom-dump)** | 893 | 2026-08 | 2026-08 | 15 | 6.4 | 6 | 3/3 | Dumps and diffs Swift values, for test failure messages. |
+| 🏆 | **[swift-custom-dump](https://github.com/pointfreeco/swift-custom-dump)** | 893 | 2026-08 | 2026-08 | 15 | 6.4 | 6 | 2/2 | Dumps and diffs Swift values, for test failure messages. |
 
 ### Concurrency testing
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-concurrency-extras](https://github.com/pointfreeco/swift-concurrency-extras)** | 493 | 2026-10 | 2026-10 | 13 | 6.0 | 6 | 2/2 | Utilities for testing Swift concurrency code. |
+| 🏆 | **[swift-concurrency-extras](https://github.com/pointfreeco/swift-concurrency-extras)** | 494 | 2026-10 | 2026-10 | 13 | 6.0 | 6 | 2/2 | Utilities for testing Swift concurrency code. |
 
 ## Tooling
 
@@ -409,7 +409,7 @@ Apple native: `Swift Testing #expect / #require` (Xcode 16)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[SwiftLint](https://github.com/realm/SwiftLint)** | 19.8k | 2026-08 | 2026-11 | — | 5.9 | 5 | 71% | Enforces Swift style and conventions. |
+| 🏆 | **[SwiftLint](https://github.com/realm/SwiftLint)** | 19.8k | 2026-08 | 2026-11 | — | 5.9 | 5 | 68% | Enforces Swift style and conventions. |
 
 ### Formatting
 
@@ -417,21 +417,21 @@ Apple native: `xcrun swift-format (bundled with Xcode)` (Xcode 16)
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[SwiftFormat](https://github.com/nicklockwood/SwiftFormat)** | 9.0k | 2026-11 | 2026-11 | — | 5.7 | 5 | 86% | Swift code formatter. |
-| 🟢 | [swift-format](https://github.com/swiftlang/swift-format) | 3.0k | 2026-09 | 2026-11 | 16 | 6.0 | 5 | 63% | Swift code formatter from the Swift project. |
+| 🏆 | **[SwiftFormat](https://github.com/nicklockwood/SwiftFormat)** | 9.0k | 2026-11 | 2026-11 | — | 5.7 | 5 | 87% | Swift code formatter. |
+| 🟢 | [swift-format](https://github.com/swiftlang/swift-format) | 3.0k | 2026-09 | 2026-11 | 16 | 6.0 | 5 | 62% | Swift code formatter from the Swift project. |
 
 ### Project generation
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[XcodeGen](https://github.com/yonaskolb/XcodeGen)** | 9.0k | 2026-11 | 2026-11 | — | 5.9 | 5 | 66% | Generates an Xcode project from project.yml. |
-| 🟢 | [tuist](https://github.com/tuist/tuist) | 5.9k | 2026-11 | 2026-11 | — | 6.1 | 6/5 | 69% | Generates Xcode projects from Project.swift; also caching and build insights. |
+| 🏆 | **[XcodeGen](https://github.com/yonaskolb/XcodeGen)** | 9.0k | 2026-11 | 2026-11 | — | 5.9 | 5 | 69% | Generates an Xcode project from project.yml. |
+| 🟢 | [tuist](https://github.com/tuist/tuist) | 5.9k | 2026-11 | 2026-11 | — | 6.1 | 6/5 | 68% | Generates Xcode projects from Project.swift; also caching and build insights. |
 
 ### Build log formatting
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[xcbeautify](https://github.com/cpisciotta/xcbeautify)** | 1.6k | 2026-04 | 2026-08 | — | 6.1 | 6 | 10% | Formatter for xcodebuild output. |
+| 🏆 | **[xcbeautify](https://github.com/cpisciotta/xcbeautify)** | 1.6k | 2026-04 | 2026-08 | — | 6.1 | 6 | 0% | Formatter for xcodebuild output. |
 
 ### View debugging
 
@@ -439,7 +439,7 @@ Apple native: `Xcode View Debugger (Debug View Hierarchy)`
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[LookInside](https://github.com/LookInsideApp/LookInside)** | 403 | 2026-11 | 2026-11 | 15 | 5.10 | 5 | 55% | Mac app to inspect views, layers, frames and properties of a running iOS or macOS app. |
+| 🏆 | **[LookInside](https://github.com/LookInsideApp/LookInside)** | 405 | 2026-11 | 2026-11 | 15 | 5.10 | 5 | 58% | Mac app to inspect views, layers, frames and properties of a running iOS or macOS app. |
 | ⚪ | [LookinServer](https://github.com/QMUI/LookinServer) | 2.9k | 2024-04 | 2024-06 | 9 | 5.3 | 5 | 0/3 | iOS framework for the Lookin macOS app: inspect and modify views in a running app. |
 | 🟢 | [LookInside-Release](https://github.com/LookInsideApp/LookInside-Release) | 10 | 2026-11 | 2026-11 | 15 | 5.9 | ObjC/C | 0/0 | LookInside server package for iOS apps (Swift Package Manager or CocoaPods). |
 
@@ -460,8 +460,8 @@ Apple native: `xcodebuild archive / -exportArchive` · `Xcode Cloud`
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[fastlane](https://github.com/fastlane/fastlane)** | 42.5k | 2026-11 | 2026-11 | — | 4.0 | 5 | 85% | Automates signing, screenshots, builds and releases. |
-| 🟢 | [App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI) | 8.5k | 2026-11 | 2026-11 | — | — | — | 100% | CLI for App Store Connect: builds, TestFlight, metadata, submissions. |
+| 🏆 | **[fastlane](https://github.com/fastlane/fastlane)** | 42.5k | 2026-11 | 2026-11 | — | 4.0 | 5 | 86% | Automates signing, screenshots, builds and releases. |
+| 🟢 | [App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI) | 8.6k | 2026-11 | 2026-11 | — | — | — | 100% | CLI for App Store Connect: builds, TestFlight, metadata, submissions. |
 
 ## AI agent tooling
 
@@ -471,14 +471,14 @@ Apple native: `xcrun mcpbridge (Xcode MCP server)` (Xcode 26.3) [source](https:/
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP)** | 6.6k | 2026-09 | 2026-10 | — | — | — | 51% | MCP server and CLI to build, run, test, debug and scaffold iOS/macOS projects (formerly XcodeBuildMCP). |
+| 🏆 | **[MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP)** | 6.6k | 2026-09 | 2026-10 | — | — | — | 48% | MCP server and CLI to build, run, test, debug and scaffold iOS/macOS projects (formerly XcodeBuildMCP). |
 
 ### Simulator & device UI automation
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[mobile-mcp](https://github.com/mobile-next/mobile-mcp)** | 10.8k | 2026-11 | 2026-11 | — | — | — | 76% | MCP server to drive iOS and Android simulators and devices. |
-| 🟢 | [agent-device](https://github.com/callstack/agent-device) | 5.5k | 2026-11 | 2026-11 | — | — | — | 97% | CLI, MCP server and Node.js API to control mobile, web, TV and desktop apps on devices and simulators. |
+| 🏆 | **[mobile-mcp](https://github.com/mobile-next/mobile-mcp)** | 11.0k | 2026-11 | 2026-11 | — | — | — | 72% | MCP server to drive iOS and Android simulators and devices. |
+| 🟢 | [agent-device](https://github.com/callstack/agent-device) | 5.6k | 2026-11 | 2026-11 | — | — | — | 100% | CLI, MCP server and Node.js API to control mobile, web, TV and desktop apps on devices and simulators. |
 | 🟢 | [AXe](https://github.com/cameroncooke/AXe) | 2.4k | 2026-11 | 2026-11 | — | 5.10 | 5 | 95% | CLI for Simulator UI automation through accessibility APIs. |
 | 🟢 | [ios-simulator-mcp](https://github.com/joshuayoes/ios-simulator-mcp) | 2.2k | 2026-11 | 2026-11 | — | — | — | 75% | MCP server to tap, type and inspect UI in the iOS Simulator. |
 | 🟢 | [sim-use](https://github.com/lycorp-jp/sim-use) | 1.6k | 2026-11 | 2026-11 | — | 5.10 | 5 | 56% | CLI for AI agents to read and act on iOS Simulator, Android emulator/device and physical iPhone screens. |
@@ -488,7 +488,7 @@ Apple native: `xcrun mcpbridge (Xcode MCP server)` (Xcode 26.3) [source](https:/
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
 | 🏆 | **[apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** | 1.4k | 2025-09 | 2026-03 | — | — | — | 0% | MCP server to search Apple developer documentation. |
-| 🟢 | [sosumi.ai](https://github.com/NSHipster/sosumi.ai) | 492 | 2026-11 | 2026-11 | — | — | — | 96% | Serves Apple developer docs as Markdown for AI tools. |
+| 🟢 | [sosumi.ai](https://github.com/NSHipster/sosumi.ai) | 500 | 2026-11 | 2026-11 | — | — | — | 96% | Serves Apple developer docs as Markdown for AI tools. |
 
 ### SwiftUI skills
 
@@ -519,7 +519,7 @@ Apple native: `xcrun mcpbridge (Xcode MCP server)` (Xcode 26.3) [source](https:/
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[Swift-Agent-Skills](https://github.com/twostraws/Swift-Agent-Skills)** | 3.1k | — | 2026-09 | — | — | — | 0/2 | Index of Swift agent skills, grouped by framework. |
+| 🏆 | **[Swift-Agent-Skills](https://github.com/twostraws/Swift-Agent-Skills)** | 3.1k | — | 2026-11 | — | — | — | 0/2 | Index of Swift agent skills, grouped by framework. |
 
 ### AGENTS.md templates
 

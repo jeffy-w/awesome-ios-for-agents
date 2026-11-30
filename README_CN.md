@@ -4,7 +4,7 @@
 
 **用数据挑选 iOS 开源库，给人看，也给 AI 编程 agent 用。**
 
-每个库都列出同样的数据：star 数、最近一次 Release、最近一次提交、最低 iOS 版本、Swift tools 版本、Swift 语言模式和 issue 回复率。每个分类的首选按固定规则算出。数据更新于 **2026-11-23**，之后由 GitHub Actions 每周刷新。
+每个库都列出同样的数据：star 数、最近一次 Release、最近一次提交、最低 iOS 版本、Swift tools 版本、Swift 语言模式和 issue 回复率。每个分类的首选按固定规则算出。数据更新于 **2026-11-30**，之后由 GitHub Actions 每周刷新。
 
 ## 给 agent 用
 
@@ -23,7 +23,7 @@ agent 也可以直接读取数据：[`catalog.json`](catalog.json) · [`llms.txt
 - **🏆 首选** = 分类中 star 最多的 🟢/🟡 条目。依附于其他库的扩展不参与排名。服务商 SDK 的分类（后端、付费、数据分析、崩溃监控、第三方登录）*不排名*，按服务本身选择。
 - **最低 iOS** 和 **Swift tools** 读取自最新 Release 标签下的 `Package.swift`（Release 标签不是版本号时，用最高的版本号标签；都没有时用默认分支）。
 - **Swift 模式** 是库自己的 target 用哪种语言模式编译，用 `swift package dump-package`（Swift 6.4.2）读取：`6` · `5` · `6/5`（各有一部分 target）· `strict` = Swift 5 模式但开了完整并发检查。只统计含 Swift 源码的 target，纯 ObjC/C 库显示 `ObjC/C`；`—` = 不是 Swift 包或读取失败。它不会改变你的 App 的语言模式；`6` 表示库的 API 做过数据竞争检查，你的 Swift 6 代码用它时较少需要 `@preconcurrency` 之类的绕行。
-- **Issue 回复** = 2025-10-24 至 2026-10-24 期间项目外部人员提的 issue 中，被维护者回复或关闭的比例（每个仓库取最近 100 个；bot 不算）。不足 5 个时显示原始数量，如 `0/2`；`off` = 仓库关闭了 issue。仅供参考，不参与首选计算。
+- **Issue 回复** = 2025-10-31 至 2026-10-31 期间项目外部人员提的 issue 中，被维护者回复或关闭的比例（每个仓库取最近 100 个；bot 不算）。不足 5 个时显示原始数量，如 `0/2`；`off` = 仓库关闭了 issue。仅供参考，不参与首选计算。
 - Swift 模式或 issue 回复后面带 `*` = 这次没读到，沿用上次读到的值；日期见 catalog.json 的 `swift_mode_checked` 和 `issues_checked`。
 - **Apple 原生** 列出能完成同样工作的系统 API 及其最低系统版本。
 - 分类和描述是人工编写的，只说明项目做什么；备注引用来源原文。状态和排名由 [`scripts/build.py`](scripts/build.py) 计算。
@@ -77,7 +77,7 @@ Apple 原生: `URLSessionWebSocketTask` (iOS 13)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| ⚪ | [Starscream](https://github.com/daltoniam/Starscream) | 8.6k | 2024-03 | 2024-03 | — | 5.3 | 5 | 0/2 | WebSocket 客户端。 |
+| ⚪ | [Starscream](https://github.com/daltoniam/Starscream) | 8.6k | 2024-03 | 2024-03 | — | 5.3 | 5 | 0/1 | WebSocket 客户端。 |
 
 ### 网络状态监测
 
@@ -93,10 +93,10 @@ Apple 原生: `AsyncImage` (iOS 15)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[SDWebImage](https://github.com/SDWebImage/SDWebImage)** | 25.6k | 2026-02 | 2026-04 | 9 | 5.3 | ObjC/C | 33% | 图片下载与缓存，带动图 WebP、AVIF、HEIC 解码器。 |
-| 🟢 | [Kingfisher](https://github.com/onevcat/Kingfisher) | 24.4k | 2026-11 | 2026-11 | 15 | 6.2 | 5 | 90% | 下载并缓存网络图片，支持 UIKit 和 SwiftUI。 |
+| 🏆 | **[SDWebImage](https://github.com/SDWebImage/SDWebImage)** | 25.6k | 2026-02 | 2026-04 | 9 | 5.3 | ObjC/C | 30% | 图片下载与缓存，带动图 WebP、AVIF、HEIC 解码器。 |
+| 🟢 | [Kingfisher](https://github.com/onevcat/Kingfisher) | 24.4k | 2026-11 | 2026-11 | 15 | 6.2 | 5 | 89% | 下载并缓存网络图片，支持 UIKit 和 SwiftUI。 |
 | 🟢 | [Nuke](https://github.com/kean/Nuke) | 8.7k | 2026-11 | 2026-11 | 16 | 6.4 | 6 | 100% | 图片加载管线，支持缓存、预加载和渐进式解码。 |
-| 🟡 | [SDWebImageSwiftUI](https://github.com/SDWebImage/SDWebImageSwiftUI) | 2.6k | 2025-11 | 2026-02 | 14 | 5.3 | 5 | 1/3 | SDWebImage 的 SwiftUI 视图组件。 |
+| 🟡 | [SDWebImageSwiftUI](https://github.com/SDWebImage/SDWebImageSwiftUI) | 2.6k | 2025-11 | 2026-02 | 14 | 5.3 | 5 | 0/2 | SDWebImage 的 SwiftUI 视图组件。 |
 
 ### 本地数据库
 
@@ -104,7 +104,7 @@ Apple 原生: `SwiftData` (iOS 17) · `Core Data` (iOS 3)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[realm-swift](https://github.com/realm/realm-swift)** | 16.6k | 2026-09 | 2026-09 | 12 | 6.2.1 | 6 | 30% | 面向移动端的对象数据库。 |
+| 🏆 | **[realm-swift](https://github.com/realm/realm-swift)** | 16.6k | 2026-09 | 2026-09 | 12 | 6.2.1 | 6 | 26% | 面向移动端的对象数据库。 |
 | 🟢 | [SQLite.swift](https://github.com/stephencelis/SQLite.swift) | 10.2k | 2026-10 | 2026-10 | 15 | 6.1 | 6 | 89% | SQLite3 的 Swift 封装，用类型化表达式写查询。 |
 | 🟢 | [GRDB.swift](https://github.com/groue/GRDB.swift) | 8.8k | 2026-11 | 2026-11 | 13 | 6.1 | 6 | 100% | SQLite 工具集，提供迁移、记录类型和数据库变化监听。 |
 | 🟢 | [sqlite-data](https://github.com/pointfreeco/sqlite-data) | 2.0k | 2026-11 | 2026-11 | 16 | 6.4 | 6 | 76% | 在 SQLite（GRDB）上提供类似 SwiftData 的模型和查询，支持 CloudKit 同步。 |
@@ -136,9 +136,9 @@ Apple 原生: `UserDefaults` (iOS 2) · `@AppStorage` (iOS 14)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[Swinject](https://github.com/Swinject/Swinject)** | 6.7k | 2025-09 | 2025-09 | 12 | 6.0.0 | 6 | 0/3 | 依赖注入容器。 |
-| 🟢 | [Factory](https://github.com/hmlongco/Factory) | 2.9k | 2026-11 | 2026-11 | 15 | 6.1 | 6 | 86% | 基于容器的依赖注入。 |
-| 🟢 | [swift-dependencies](https://github.com/pointfreeco/swift-dependencies) | 2.2k | 2026-10 | 2026-10 | 15 | 6.4 | 6 | 88% | 参照 SwiftUI Environment 设计的依赖管理。 |
+| 🏆 | **[Swinject](https://github.com/Swinject/Swinject)** | 6.7k | 2025-09 | 2026-11 | 12 | 6.0.0 | 6 | 0/3 | 依赖注入容器。 |
+| 🟢 | [Factory](https://github.com/hmlongco/Factory) | 2.9k | 2026-11 | 2026-11 | 15 | 6.1 | 6 | 91% | 基于容器的依赖注入。 |
+| 🟢 | [swift-dependencies](https://github.com/pointfreeco/swift-dependencies) | 2.2k | 2026-10 | 2026-10 | 15 | 6.4 | 6 | 86% | 参照 SwiftUI Environment 设计的依赖管理。 |
 | ⚪ | [needle](https://github.com/uber/needle) | 2.0k | 2024-09 | 2026-04 | — | 5.10 | 5 | 0/1 | 编译期校验的依赖注入，按组件树分层组织依赖。 |
 
 > **备注** · needle: README：需要同时集成 NeedleFoundation 框架和 needle 代码生成器可执行文件（可用 Homebrew 安装）。 ([来源](https://github.com/uber/needle#installation))
@@ -149,7 +149,7 @@ Apple 原生: `Observation (@Observable)` (iOS 17)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture)** | 15.0k | 2026-08 | 2026-11 | 16 | 6.4 | 6 | 79% | 单向数据流架构，管理状态、动作、副作用和测试。 |
+| 🏆 | **[swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture)** | 15.0k | 2026-08 | 2026-11 | 16 | 6.4 | 6 | 81% | 单向数据流架构，管理状态、动作、副作用和测试。 |
 | 🟢 | [RIBs-iOS](https://github.com/uber/RIBs-iOS) | 194 | 2026-07 | 2026-07 | 15 | 5.5 | 5 | 0/3 | Router-Interactor-Builder 架构，把应用组织成一棵模块（RIB）树。 |
 
 > **备注** · RIBs-iOS: Package.swift：RIBs 库依赖 RxSwift 和 RxRelay。Android 版本在 uber/RIBs 仓库。 ([来源](https://github.com/uber/RIBs-iOS/blob/main/Package.swift))
@@ -161,7 +161,7 @@ Apple 原生: `NavigationStack` (iOS 16)
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
 | 🏆 | **[swift-navigation](https://github.com/pointfreeco/swift-navigation)** | 2.3k | 2026-08 | 2026-08 | 15 | 6.4 | 6 | 43% | 由状态驱动的导航工具，支持 SwiftUI、UIKit、AppKit。 |
-| 🟡 | [FlowStacks](https://github.com/johnpatrickmorgan/FlowStacks) | 972 | 2025-08 | 2025-10 | 14 | 5.10 | 5 | 0/4 | Coordinator 风格的 SwiftUI 导航，把 push 和 present 状态提升到一个路由数组中。 |
+| 🟡 | [FlowStacks](https://github.com/johnpatrickmorgan/FlowStacks) | 971 | 2025-08 | 2025-10 | 14 | 5.10 | 5 | 0/4 | Coordinator 风格的 SwiftUI 导航，把 push 和 present 状态提升到一个路由数组中。 |
 | ⚪ | [XCoordinator](https://github.com/QuickBirdEng/XCoordinator) | 2.4k | 2023-02 | 2023-02 | 9 | 5.1 | 5 | 0/0 | 基于 Coordinator 模式的 UIKit 导航，每个 Coordinator 使用强类型路由。 |
 
 ### URL 路由
@@ -181,14 +181,14 @@ Apple 原生: `os.Logger` (iOS 14)
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
 | 🏆 | **[CocoaLumberjack](https://github.com/CocoaLumberjack/CocoaLumberjack)** | 13.3k | 2026-09 | 2026-11 | 15 | 6.4 | 6 | 4/4 | 日志框架，支持写文件和日志轮转。 |
-| 🟡 | [SwiftyBeaver](https://github.com/SwiftyBeaver/SwiftyBeaver) | 6.0k | — | 2024-11 | — | 5.0 | 5 | 2/2 | 日志库，可输出到控制台、文件和云端。 |
 | 🟢 | [swift-log](https://github.com/apple/swift-log) | 4.1k | 2026-11 | 2026-11 | — | 6.2 | 6 | 86% | 跨平台的 Swift 日志接口包。 |
+| ⚪ | [SwiftyBeaver](https://github.com/SwiftyBeaver/SwiftyBeaver) | 6.0k | — | 2024-11 | — | 5.0 | 5 | 2/2 | 日志库，可输出到控制台、文件和云端。 |
 
 ### 网络与日志查看器
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[Pulse](https://github.com/kean/Pulse)** | 7.3k | 2026-06 | 2026-10 | 15 | 5.10 | 5 | 40% | 在 App 内查看网络请求和日志。 |
+| 🏆 | **[Pulse](https://github.com/kean/Pulse)** | 7.3k | 2026-06 | 2026-10 | 15 | 5.10 | 5 | 33% | 在 App 内查看网络请求和日志。 |
 
 ### 崩溃监控
 
@@ -198,8 +198,8 @@ Apple 原生: `MetricKit MXCrashDiagnostic` (iOS 14) · `Xcode Organizer crash r
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 93% | Firebase SDK，包含 Crashlytics。 |
-| 🟢 | [sentry-cocoa](https://github.com/getsentry/sentry-cocoa) | 1.1k | 2026-11 | 2026-11 | 15 | 6.0 | 5 | 100% | Sentry SDK：崩溃上报、错误追踪和性能追踪。 |
+| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 88% | Firebase SDK，包含 Crashlytics。 |
+| 🟢 | [sentry-cocoa](https://github.com/getsentry/sentry-cocoa) | 1.1k | 2026-11 | 2026-11 | 15 | 6.0 | 5 | 94% | Sentry SDK：崩溃上报、错误追踪和性能追踪。 |
 
 ### 产品数据分析
 
@@ -207,9 +207,9 @@ Apple 原生: `MetricKit MXCrashDiagnostic` (iOS 14) · `Xcode Organizer crash r
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 93% | Firebase SDK，包含 Google Analytics for Firebase。 |
-| 🟢 | [SwiftSDK](https://github.com/TelemetryDeck/SwiftSDK) | 230 | 2026-08 | 2026-08 | 12 | 5.9 | 5 strict | 85% | TelemetryDeck 数据分析 SDK。 |
-| 🟢 | [posthog-ios](https://github.com/PostHog/posthog-ios) | 120 | 2026-11 | 2026-11 | 15 | 6.2 | 5 | 88% | PostHog SDK：产品分析、功能开关和会话回放。 |
+| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 88% | Firebase SDK，包含 Google Analytics for Firebase。 |
+| 🟢 | [SwiftSDK](https://github.com/TelemetryDeck/SwiftSDK) | 230 | 2026-08 | 2026-08 | 12 | 5.9 | 5 strict | 80% | TelemetryDeck 数据分析 SDK。 |
+| 🟢 | [posthog-ios](https://github.com/PostHog/posthog-ios) | 120 | 2026-11 | 2026-11 | 15 | 6.2 | 5 | 90% | PostHog SDK：产品分析、功能开关和会话回放。 |
 
 ## 账号与付费
 
@@ -222,7 +222,7 @@ Apple 原生: `StoreKit 2` (iOS 15)
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
 | 🟢 | [purchases-ios](https://github.com/RevenueCat/purchases-ios) | 3.1k | 2026-11 | 2026-11 | 13 | 5.9 | 5 | 79% | RevenueCat SDK：购买与订阅，提供服务端收据校验和付费墙。 |
-| 🟢 | [AdaptySDK-iOS](https://github.com/adaptyteam/AdaptySDK-iOS) | 499 | 2026-11 | 2026-11 | 15 | 6.2 | 6 | 94% | Adapty SDK：购买与订阅，提供付费墙 A/B 测试。 |
+| 🟢 | [AdaptySDK-iOS](https://github.com/adaptyteam/AdaptySDK-iOS) | 499 | 2026-11 | 2026-11 | 15 | 6.2 | 6 | 93% | Adapty SDK：购买与订阅，提供付费墙 A/B 测试。 |
 
 ### 第三方登录
 
@@ -232,8 +232,8 @@ Apple 原生: `Sign in with Apple (AuthenticationServices)` (iOS 13) · `Passkey
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🟢 | [GoogleSignIn-iOS](https://github.com/google/GoogleSignIn-iOS) | 760 | 2026-10 | 2026-11 | 15 | 6.0 | 6 | 71% | Google 账号登录。 |
-| 🟢 | [Auth0.swift](https://github.com/auth0/Auth0.swift) | 467 | 2026-11 | 2026-11 | 15 | 6.0 | 6 | 85% | Auth0 身份认证 SDK。 |
+| 🟢 | [GoogleSignIn-iOS](https://github.com/google/GoogleSignIn-iOS) | 762 | 2026-10 | 2026-11 | 15 | 6.0 | 6 | 72% | Google 账号登录。 |
+| 🟢 | [Auth0.swift](https://github.com/auth0/Auth0.swift) | 468 | 2026-11 | 2026-11 | 15 | 6.0 | 6 | 85% | Auth0 身份认证 SDK。 |
 
 ### 后端即服务
 
@@ -241,8 +241,8 @@ Apple 原生: `Sign in with Apple (AuthenticationServices)` (iOS 13) · `Passkey
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 93% | Firebase SDK：Firestore、Auth、Storage、Functions 等。 |
-| 🟢 | [supabase-swift](https://github.com/supabase/supabase-swift) | 1.3k | 2026-11 | 2026-11 | 16 | 6.1 | 6/5 | 82% | Supabase SDK：Postgres 数据库、登录、存储和实时订阅。 |
+| 🟢 | [firebase-ios-sdk](https://github.com/firebase/firebase-ios-sdk) | 7.0k | 2026-11 | 2026-11 | 15 | 6.2 | 6/5 | 88% | Firebase SDK：Firestore、Auth、Storage、Functions 等。 |
+| 🟢 | [supabase-swift](https://github.com/supabase/supabase-swift) | 1.3k | 2026-11 | 2026-11 | 16 | 6.1 | 6/5 | 83% | Supabase SDK：Postgres 数据库、登录、存储和实时订阅。 |
 
 ## 界面
 
@@ -252,7 +252,7 @@ Apple 原生: `NSLayoutAnchor` (iOS 9)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[SnapKit](https://github.com/SnapKit/SnapKit)** | 20.3k | 2026-05 | 2026-07 | 14 | 6.0 | 5 | 62% | 用代码写 Auto Layout 约束的 DSL。 |
+| 🏆 | **[SnapKit](https://github.com/SnapKit/SnapKit)** | 20.3k | 2026-05 | 2026-07 | 14 | 6.0 | 5 | 57% | 用代码写 Auto Layout 约束的 DSL。 |
 
 ### SwiftUI 组件合集
 
@@ -272,7 +272,7 @@ Apple 原生: `fullScreenCover` (iOS 14)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[PopupView](https://github.com/exyte/PopupView)** | 4.1k | — | 2026-11 | 17 | 6.0 | 6 | 100% | SwiftUI 的 Toast、弹窗和浮动面板。 |
+| 🏆 | **[PopupView](https://github.com/exyte/PopupView)** | 4.1k | — | 2026-11 | 17 | 6.0 | 6 | 94% | SwiftUI 的 Toast、弹窗和浮动面板。 |
 
 ### 动画播放
 
@@ -280,8 +280,8 @@ Apple 原生: `PhaseAnimator / KeyframeAnimator` (iOS 17)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[lottie-ios](https://github.com/airbnb/lottie-ios)** | 26.9k | 2026-06 | 2026-10 | 13 | 6.0 | 5 | 47% | 播放 Lottie（After Effects 导出）动画。 |
-| 🟢 | [rive-ios](https://github.com/rive-app/rive-ios) | 863 | 2026-11 | 2026-11 | 14 | 5.10 | ObjC/C | 80% | 播放带状态机的 Rive 动画。 |
+| 🏆 | **[lottie-ios](https://github.com/airbnb/lottie-ios)** | 27.0k | 2026-06 | 2026-11 | 13 | 6.0 | 5 | 48% | 播放 Lottie（After Effects 导出）动画。 |
+| 🟢 | [rive-ios](https://github.com/rive-app/rive-ios) | 863 | 2026-11 | 2026-11 | 14 | 5.10 | ObjC/C | 82% | 播放带状态机的 Rive 动画。 |
 
 ### 图表
 
@@ -297,7 +297,7 @@ Apple 原生: `AttributedString(markdown:)` (iOS 15)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[textual](https://github.com/gonzalezreal/textual)** | 926 | 2026-06 | 2026-06 | 18 | 6.0 | 6 | 30% | 在 SwiftUI 中渲染 Markdown 和富文本。 |
+| 🏆 | **[textual](https://github.com/gonzalezreal/textual)** | 928 | 2026-06 | 2026-06 | 18 | 6.0 | 6 | 30% | 在 SwiftUI 中渲染 Markdown 和富文本。 |
 | ⚪ | [swift-markdown-ui](https://github.com/gonzalezreal/swift-markdown-ui) | 3.9k | 2024-10 | 2025-12 | 15 | 5.6 | 5 | 0/4 | 在 SwiftUI 中渲染 Markdown。 |
 
 > **备注** · swift-markdown-ui: README 原文：MarkdownUI 已进入维护模式，新开发在 Textual 中进行。 ([来源](https://github.com/gonzalezreal/swift-markdown-ui#readme))
@@ -336,13 +336,13 @@ Apple 原生: `AsyncSequence / AsyncStream (back-deployed to iOS 13 with Xcode 1
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-collections](https://github.com/apple/swift-collections)** | 4.6k | 2026-11 | 2026-11 | — | 6.4 | 6/5 | 97% | Deque、OrderedSet、OrderedDictionary、Heap 等数据结构。 |
+| 🏆 | **[swift-collections](https://github.com/apple/swift-collections)** | 4.6k | 2026-11 | 2026-11 | — | 6.4 | 6/5 | 95% | Deque、OrderedSet、OrderedDictionary、Heap 等数据结构。 |
 
 ### 序列算法
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-algorithms](https://github.com/apple/swift-algorithms)** | 6.3k | 2025-02 | 2026-11 | — | 5.7 | 5 | 57% | 序列与集合算法（chunks、windows、uniqued 等）。 |
+| 🏆 | **[swift-algorithms](https://github.com/apple/swift-algorithms)** | 6.3k | 2025-02 | 2026-11 | — | 5.7 | 5 | 67% | 序列与集合算法（chunks、windows、uniqued 等）。 |
 
 ### JSON
 
@@ -359,13 +359,13 @@ Apple 原生: `CryptoKit` (iOS 13)
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
 | 🏆 | **[CryptoSwift](https://github.com/krzyzanowskim/CryptoSwift)** | 10.6k | 2026-04 | 2026-08 | 11 | 5.6 | 5 | off | 用 Swift 实现的加密算法。 |
-| 🟢 | [swift-crypto](https://github.com/apple/swift-crypto) | 1.7k | 2026-11 | 2026-11 | — | 6.2 | 6 | 86% | CryptoKit 接口的开源实现，也支持 Linux。 |
+| 🟢 | [swift-crypto](https://github.com/apple/swift-crypto) | 1.7k | 2026-11 | 2026-11 | — | 6.2 | 6 | 94% | CryptoKit 接口的开源实现，也支持 Linux。 |
 
 ### Protocol Buffers
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-protobuf](https://github.com/apple/swift-protobuf)** | 5.0k | 2026-11 | 2026-11 | — | 6.2 | 6 | 100% | Swift 的 Protocol Buffers 运行时和代码生成器。 |
+| 🏆 | **[swift-protobuf](https://github.com/apple/swift-protobuf)** | 5.0k | 2026-11 | 2026-11 | — | 6.2 | 6 | 95% | Swift 的 Protocol Buffers 运行时和代码生成器。 |
 
 ## 测试
 
@@ -395,13 +395,13 @@ Apple 原生: `Swift Testing #expect / #require` (Xcode 16)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-custom-dump](https://github.com/pointfreeco/swift-custom-dump)** | 893 | 2026-08 | 2026-08 | 15 | 6.4 | 6 | 3/3 | 输出 Swift 数据并对比差异，用于测试失败信息。 |
+| 🏆 | **[swift-custom-dump](https://github.com/pointfreeco/swift-custom-dump)** | 893 | 2026-08 | 2026-08 | 15 | 6.4 | 6 | 2/2 | 输出 Swift 数据并对比差异，用于测试失败信息。 |
 
 ### 并发代码测试
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[swift-concurrency-extras](https://github.com/pointfreeco/swift-concurrency-extras)** | 493 | 2026-10 | 2026-10 | 13 | 6.0 | 6 | 2/2 | 测试 Swift 并发代码的工具。 |
+| 🏆 | **[swift-concurrency-extras](https://github.com/pointfreeco/swift-concurrency-extras)** | 494 | 2026-10 | 2026-10 | 13 | 6.0 | 6 | 2/2 | 测试 Swift 并发代码的工具。 |
 
 ## 工具链
 
@@ -409,7 +409,7 @@ Apple 原生: `Swift Testing #expect / #require` (Xcode 16)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[SwiftLint](https://github.com/realm/SwiftLint)** | 19.8k | 2026-08 | 2026-11 | — | 5.9 | 5 | 71% | 检查 Swift 代码风格和约定。 |
+| 🏆 | **[SwiftLint](https://github.com/realm/SwiftLint)** | 19.8k | 2026-08 | 2026-11 | — | 5.9 | 5 | 68% | 检查 Swift 代码风格和约定。 |
 
 ### 代码格式化
 
@@ -417,21 +417,21 @@ Apple 原生: `xcrun swift-format (bundled with Xcode)` (Xcode 16)
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[SwiftFormat](https://github.com/nicklockwood/SwiftFormat)** | 9.0k | 2026-11 | 2026-11 | — | 5.7 | 5 | 86% | Swift 代码格式化工具。 |
-| 🟢 | [swift-format](https://github.com/swiftlang/swift-format) | 3.0k | 2026-09 | 2026-11 | 16 | 6.0 | 5 | 63% | Swift 项目维护的代码格式化工具。 |
+| 🏆 | **[SwiftFormat](https://github.com/nicklockwood/SwiftFormat)** | 9.0k | 2026-11 | 2026-11 | — | 5.7 | 5 | 87% | Swift 代码格式化工具。 |
+| 🟢 | [swift-format](https://github.com/swiftlang/swift-format) | 3.0k | 2026-09 | 2026-11 | 16 | 6.0 | 5 | 62% | Swift 项目维护的代码格式化工具。 |
 
 ### 工程生成
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[XcodeGen](https://github.com/yonaskolb/XcodeGen)** | 9.0k | 2026-11 | 2026-11 | — | 5.9 | 5 | 66% | 根据 project.yml 生成 Xcode 工程。 |
-| 🟢 | [tuist](https://github.com/tuist/tuist) | 5.9k | 2026-11 | 2026-11 | — | 6.1 | 6/5 | 69% | 根据 Project.swift 生成 Xcode 工程，另有缓存和构建分析。 |
+| 🏆 | **[XcodeGen](https://github.com/yonaskolb/XcodeGen)** | 9.0k | 2026-11 | 2026-11 | — | 5.9 | 5 | 69% | 根据 project.yml 生成 Xcode 工程。 |
+| 🟢 | [tuist](https://github.com/tuist/tuist) | 5.9k | 2026-11 | 2026-11 | — | 6.1 | 6/5 | 68% | 根据 Project.swift 生成 Xcode 工程，另有缓存和构建分析。 |
 
 ### 构建日志格式化
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[xcbeautify](https://github.com/cpisciotta/xcbeautify)** | 1.6k | 2026-04 | 2026-08 | — | 6.1 | 6 | 10% | xcodebuild 输出格式化工具。 |
+| 🏆 | **[xcbeautify](https://github.com/cpisciotta/xcbeautify)** | 1.6k | 2026-04 | 2026-08 | — | 6.1 | 6 | 0% | xcodebuild 输出格式化工具。 |
 
 ### 界面调试
 
@@ -439,7 +439,7 @@ Apple 原生: `Xcode View Debugger (Debug View Hierarchy)`
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[LookInside](https://github.com/LookInsideApp/LookInside)** | 403 | 2026-11 | 2026-11 | 15 | 5.10 | 5 | 55% | Mac 应用，查看运行中 iOS 或 macOS App 的视图、图层、frame 和属性。 |
+| 🏆 | **[LookInside](https://github.com/LookInsideApp/LookInside)** | 405 | 2026-11 | 2026-11 | 15 | 5.10 | 5 | 58% | Mac 应用，查看运行中 iOS 或 macOS App 的视图、图层、frame 和属性。 |
 | ⚪ | [LookinServer](https://github.com/QMUI/LookinServer) | 2.9k | 2024-04 | 2024-06 | 9 | 5.3 | 5 | 0/3 | 配合 Lookin macOS 应用的 iOS 框架：查看和修改运行中 App 的视图。 |
 | 🟢 | [LookInside-Release](https://github.com/LookInsideApp/LookInside-Release) | 10 | 2026-11 | 2026-11 | 15 | 5.9 | ObjC/C | 0/0 | LookInside 的 iOS 端 server 包（支持 Swift Package Manager 和 CocoaPods）。 |
 
@@ -460,8 +460,8 @@ Apple 原生: `xcodebuild archive / -exportArchive` · `Xcode Cloud`
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[fastlane](https://github.com/fastlane/fastlane)** | 42.5k | 2026-11 | 2026-11 | — | 4.0 | 5 | 85% | 自动化签名、截图、构建和发布。 |
-| 🟢 | [App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI) | 8.5k | 2026-11 | 2026-11 | — | — | — | 100% | App Store Connect 命令行：构建、TestFlight、元数据、提交审核。 |
+| 🏆 | **[fastlane](https://github.com/fastlane/fastlane)** | 42.5k | 2026-11 | 2026-11 | — | 4.0 | 5 | 86% | 自动化签名、截图、构建和发布。 |
+| 🟢 | [App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI) | 8.6k | 2026-11 | 2026-11 | — | — | — | 100% | App Store Connect 命令行：构建、TestFlight、元数据、提交审核。 |
 
 ## AI agent 工具
 
@@ -471,14 +471,14 @@ Apple 原生: `xcrun mcpbridge (Xcode MCP server)` (Xcode 26.3) [来源](https:/
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP)** | 6.6k | 2026-09 | 2026-10 | — | — | — | 51% | MCP 服务和命令行：编译、运行、测试、调试、创建 iOS/macOS 项目（原名 XcodeBuildMCP）。 |
+| 🏆 | **[MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP)** | 6.6k | 2026-09 | 2026-10 | — | — | — | 48% | MCP 服务和命令行：编译、运行、测试、调试、创建 iOS/macOS 项目（原名 XcodeBuildMCP）。 |
 
 ### 模拟器与真机界面自动化
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[mobile-mcp](https://github.com/mobile-next/mobile-mcp)** | 10.8k | 2026-11 | 2026-11 | — | — | — | 76% | 操作 iOS 和 Android 模拟器及真机的 MCP 服务。 |
-| 🟢 | [agent-device](https://github.com/callstack/agent-device) | 5.5k | 2026-11 | 2026-11 | — | — | — | 97% | 命令行、MCP 服务和 Node.js API，用于在真机和模拟器上操作移动、Web、电视和桌面应用。 |
+| 🏆 | **[mobile-mcp](https://github.com/mobile-next/mobile-mcp)** | 11.0k | 2026-11 | 2026-11 | — | — | — | 72% | 操作 iOS 和 Android 模拟器及真机的 MCP 服务。 |
+| 🟢 | [agent-device](https://github.com/callstack/agent-device) | 5.6k | 2026-11 | 2026-11 | — | — | — | 100% | 命令行、MCP 服务和 Node.js API，用于在真机和模拟器上操作移动、Web、电视和桌面应用。 |
 | 🟢 | [AXe](https://github.com/cameroncooke/AXe) | 2.4k | 2026-11 | 2026-11 | — | 5.10 | 5 | 95% | 通过辅助功能接口自动操作模拟器的命令行工具。 |
 | 🟢 | [ios-simulator-mcp](https://github.com/joshuayoes/ios-simulator-mcp) | 2.2k | 2026-11 | 2026-11 | — | — | — | 75% | 在 iOS 模拟器里点击、输入、查看界面的 MCP 服务。 |
 | 🟢 | [sim-use](https://github.com/lycorp-jp/sim-use) | 1.6k | 2026-11 | 2026-11 | — | 5.10 | 5 | 56% | 供 AI agent 读取和操作 iOS 模拟器、Android 模拟器/真机和 iPhone 真机屏幕的命令行工具。 |
@@ -488,7 +488,7 @@ Apple 原生: `xcrun mcpbridge (Xcode MCP server)` (Xcode 26.3) [来源](https:/
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
 | 🏆 | **[apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** | 1.4k | 2025-09 | 2026-03 | — | — | — | 0% | 搜索 Apple 开发者文档的 MCP 服务。 |
-| 🟢 | [sosumi.ai](https://github.com/NSHipster/sosumi.ai) | 492 | 2026-11 | 2026-11 | — | — | — | 96% | 把 Apple 开发者文档转成 Markdown 供 AI 读取。 |
+| 🟢 | [sosumi.ai](https://github.com/NSHipster/sosumi.ai) | 500 | 2026-11 | 2026-11 | — | — | — | 96% | 把 Apple 开发者文档转成 Markdown 供 AI 读取。 |
 
 ### SwiftUI skills
 
@@ -519,7 +519,7 @@ Apple 原生: `xcrun mcpbridge (Xcode MCP server)` (Xcode 26.3) [来源](https:/
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🏆 | **[Swift-Agent-Skills](https://github.com/twostraws/Swift-Agent-Skills)** | 3.1k | — | 2026-09 | — | — | — | 0/2 | 按框架整理的 Swift agent skills 索引。 |
+| 🏆 | **[Swift-Agent-Skills](https://github.com/twostraws/Swift-Agent-Skills)** | 3.1k | — | 2026-11 | — | — | — | 0/2 | 按框架整理的 Swift agent skills 索引。 |
 
 ### AGENTS.md 模板
 
