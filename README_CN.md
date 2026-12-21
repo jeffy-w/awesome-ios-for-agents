@@ -232,7 +232,7 @@ Apple 原生: `Sign in with Apple (AuthenticationServices)` (iOS 13) · `Passkey
 
 | | 库 | Stars | Release | 最近提交 | 最低 iOS | Swift tools | Swift 模式 | Issue 回复 | 用途 |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🟢 | [GoogleSignIn-iOS](https://github.com/google/GoogleSignIn-iOS) | 767 | 2026-10 | 2026-12 | 15 | 6.0 | 6 | 75% | Google 账号登录。 |
+| 🟢 | [GoogleSignIn-iOS](https://github.com/google/GoogleSignIn-iOS) | 766 | 2026-10 | 2026-12 | 15 | 6.0 | 6 | 75% | Google 账号登录。 |
 | 🟢 | [Auth0.swift](https://github.com/auth0/Auth0.swift) | 468 | 2026-11 | 2026-12 | 15 | 6.0 | 6 | 85% | Auth0 身份认证 SDK。 |
 
 ### 后端即服务

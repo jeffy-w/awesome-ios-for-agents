@@ -16,7 +16,7 @@ Rules: last activity = latest GitHub release date; for repos with no GitHub rele
 
 ## HTTP client
 Native: URLSession async/await (iOS 15)
-- Alamofire/Alamofire [active TOP] stars=42398 last_activity=2026-09-10 min_ios=15 spm_version=5.12.2 swift_mode=5 issues=88% — HTTP client with request interceptors, retry, multipart upload and progress.
+- Alamofire/Alamofire [active TOP] stars=42399 last_activity=2026-09-10 min_ios=15 spm_version=5.12.2 swift_mode=5 issues=88% — HTTP client with request interceptors, retry, multipart upload and progress.
 - Moya/Moya [inactive] stars=15355 last_activity=2022-08-12 min_ios=10 spm_version=15.0.3 swift_mode=5 issues=0/2 — Network abstraction layer built on Alamofire.
 - kean/Get [inactive] stars=988 last_activity=2024-10-15 min_ios=13 spm_version=2.2.1 swift_mode=5 issues=0/0 — Typed API client built on URLSession.
 
@@ -34,7 +34,7 @@ Native: NWPathMonitor (Network framework) (iOS 12)
 ## Image loading & caching
 Native: AsyncImage (iOS 15)
 - SDWebImage/SDWebImage [active TOP] stars=25609 last_activity=2026-02-26 min_ios=9 spm_version=5.21.7 swift_mode=ObjC/C issues=32% — Image downloader and cache, with coders for animated WebP, AVIF and HEIC.
-- onevcat/Kingfisher [active] stars=24431 last_activity=2026-12-19 min_ios=15 spm_version=8.17.2 swift_mode=5 issues=90% — Downloads and caches remote images for UIKit and SwiftUI.
+- onevcat/Kingfisher [active] stars=24432 last_activity=2026-12-19 min_ios=15 spm_version=8.17.2 swift_mode=5 issues=90% — Downloads and caches remote images for UIKit and SwiftUI.
 - kean/Nuke [active] stars=8704 last_activity=2026-12-21 min_ios=16 spm_version=14.0.2 swift_mode=6 issues=100% — Image loading pipeline with caching, prefetching and progressive decoding.
 - SDWebImage/SDWebImageSwiftUI [slowing] stars=2564 last_activity=2025-11-03 min_ios=14 spm_version=3.1.4 swift_mode=5 issues=0/2 — SwiftUI views for SDWebImage.
 
@@ -42,14 +42,14 @@ Native: AsyncImage (iOS 15)
 Native: SwiftData (iOS 17); Core Data (iOS 3)
 - realm/realm-swift [active TOP] stars=16611 last_activity=2026-09-27 min_ios=12 spm_version=20.0.6 swift_mode=6 issues=17% — Object database for mobile.
 - stephencelis/SQLite.swift [active] stars=10197 last_activity=2026-12-20 min_ios=15 spm_version=0.18.0 swift_mode=6 issues=0/0 — Swift layer over SQLite3 with typed query expressions.
-- groue/GRDB.swift [active] stars=8788 last_activity=2026-11-30 min_ios=13 spm_version=7.12.1 swift_mode=6 issues=100% — SQLite toolkit with migrations, record types and database observation.
+- groue/GRDB.swift [active] stars=8789 last_activity=2026-11-30 min_ios=13 spm_version=7.12.1 swift_mode=6 issues=100% — SQLite toolkit with migrations, record types and database observation.
 - pointfreeco/sqlite-data [active] stars=1969 last_activity=2026-11-09 min_ios=16 spm_version=1.13.0 swift_mode=6 issues=65% — SwiftData-style models and queries on SQLite (GRDB), with CloudKit synchronization.
 
 ## Keychain
 Native: Keychain Services (Security framework) (iOS 2)
 - square/Valet [active TOP] stars=4172 last_activity=2026-09-09 min_ios=12 spm_version=5.1.1 swift_mode=6 issues=3/4 — Keychain wrapper with iCloud keychain and Secure Enclave support.
 - auth0/SimpleKeychain [active] stars=727 last_activity=2026-12-14 min_ios=17 spm_version=1.4.0 swift_mode=6 issues=0/0 — Keychain wrapper.
-- kishikawakatsumi/KeychainAccess [inactive] stars=8267 last_activity=2021-03-01 min_ios=8 spm_version=4.2.2 swift_mode=5 issues=0/2 — Keychain wrapper.
+- kishikawakatsumi/KeychainAccess [inactive] stars=8268 last_activity=2021-03-01 min_ios=8 spm_version=4.2.2 swift_mode=5 issues=0/2 — Keychain wrapper.
 - evgenyneu/keychain-swift [inactive] stars=3010 last_activity=2024-04-26 min_ios=unknown spm_version=24.0.0 swift_mode=5 issues=0/0 — Keychain wrapper.
 
 ## Preferences (UserDefaults)
@@ -79,20 +79,20 @@ Native: onOpenURL (SwiftUI) (iOS 14); UISceneDelegate scene(_:openURLContexts:) 
 
 ## Logging
 Native: os.Logger (iOS 14)
-- CocoaLumberjack/CocoaLumberjack [active TOP] stars=13334 last_activity=2026-09-21 min_ios=15 spm_version=3.10.0 swift_mode=6 issues=4/4 — Logging framework with file logging and rotation.
+- CocoaLumberjack/CocoaLumberjack [active TOP] stars=13335 last_activity=2026-09-21 min_ios=15 spm_version=3.10.0 swift_mode=6 issues=4/4 — Logging framework with file logging and rotation.
 - apple/swift-log [active] stars=4066 last_activity=2026-12-09 min_ios=unknown spm_version=1.18.0 swift_mode=6 issues=87% — Logging API package for Swift on all platforms.
-- SwiftyBeaver/SwiftyBeaver [inactive] stars=6039 last_activity=2024-11-26 min_ios=unknown spm_version=2.1.1 swift_mode=5 issues=2/2 — Logging with console, file and cloud destinations.
+- SwiftyBeaver/SwiftyBeaver [inactive] stars=6040 last_activity=2024-11-26 min_ios=unknown spm_version=2.1.1 swift_mode=5 issues=2/2 — Logging with console, file and cloud destinations.
 
 ## Network & log inspector
-- kean/Pulse [active TOP] stars=7278 last_activity=2026-06-10 min_ios=15 spm_version=5.2.3 swift_mode=5 issues=44% — In-app viewer for network requests and logs.
+- kean/Pulse [active TOP] stars=7280 last_activity=2026-06-10 min_ios=15 spm_version=5.2.3 swift_mode=5 issues=44% — In-app viewer for network requests and logs.
 
 ## Crash reporting (not ranked)
 Native: MetricKit MXCrashDiagnostic (iOS 14); Xcode Organizer crash reports
-- firebase/firebase-ios-sdk [active] stars=7019 last_activity=2026-12-09 min_ios=15 spm_version=13.3.0 swift_mode=6/5 issues=85% — Firebase SDK; includes Crashlytics.
+- firebase/firebase-ios-sdk [active] stars=7018 last_activity=2026-12-09 min_ios=15 spm_version=13.3.0 swift_mode=6/5 issues=85% — Firebase SDK; includes Crashlytics.
 - getsentry/sentry-cocoa [active] stars=1144 last_activity=2026-12-17 min_ios=15 spm_version=9.37.1 swift_mode=5 issues=83% — Sentry SDK: crash reporting, error tracking and performance tracing.
 
 ## Product analytics (not ranked)
-- firebase/firebase-ios-sdk [active] stars=7019 last_activity=2026-12-09 min_ios=15 spm_version=13.3.0 swift_mode=6/5 issues=85% — Firebase SDK; includes Google Analytics for Firebase.
+- firebase/firebase-ios-sdk [active] stars=7018 last_activity=2026-12-09 min_ios=15 spm_version=13.3.0 swift_mode=6/5 issues=85% — Firebase SDK; includes Google Analytics for Firebase.
 - TelemetryDeck/SwiftSDK [active] stars=233 last_activity=2026-12-18 min_ios=15 spm_version=3.0.1 swift_mode=6 issues=74% — TelemetryDeck analytics SDK.
 - PostHog/posthog-ios [active] stars=122 last_activity=2026-12-19 min_ios=15 spm_version=4.6.1 swift_mode=5 issues=92% — PostHog SDK: product analytics, feature flags and session replay.
 
@@ -103,11 +103,11 @@ Native: StoreKit 2 (iOS 15)
 
 ## Third-party sign-in (not ranked)
 Native: Sign in with Apple (AuthenticationServices) (iOS 13); Passkeys (AuthenticationServices) (iOS 16)
-- google/GoogleSignIn-iOS [active] stars=767 last_activity=2026-10-23 min_ios=15 spm_version=10.1.0 swift_mode=6 issues=75% — Sign in with Google.
+- google/GoogleSignIn-iOS [active] stars=766 last_activity=2026-10-23 min_ios=15 spm_version=10.1.0 swift_mode=6 issues=75% — Sign in with Google.
 - auth0/Auth0.swift [active] stars=468 last_activity=2026-11-13 min_ios=15 spm_version=3.3.1 swift_mode=6 issues=85% — Auth0 authentication SDK.
 
 ## Backend as a service (not ranked)
-- firebase/firebase-ios-sdk [active] stars=7019 last_activity=2026-12-09 min_ios=15 spm_version=13.3.0 swift_mode=6/5 issues=85% — Firebase SDK: Firestore, Auth, Storage, Functions and more.
+- firebase/firebase-ios-sdk [active] stars=7018 last_activity=2026-12-09 min_ios=15 spm_version=13.3.0 swift_mode=6/5 issues=85% — Firebase SDK: Firestore, Auth, Storage, Functions and more.
 - supabase/supabase-swift [active] stars=1314 last_activity=2026-12-17 min_ios=16 spm_version=2.55.9 swift_mode=6/5 issues=84% — Supabase SDK: Postgres database, auth, storage and realtime.
 
 ## UIKit Auto Layout DSL
@@ -142,7 +142,7 @@ Native: AttributedString(markdown:) (iOS 15)
 - scinfu/SwiftSoup [active TOP] stars=5146 last_activity=2026-12-20 min_ios=13 spm_version=2.15.1 swift_mode=6 issues=93% — Parses and cleans HTML.
 
 ## Markdown parsing
-- swiftlang/swift-markdown [active TOP] stars=3472 last_activity=2026-09-21 min_ios=unknown spm_version=0.9.0 swift_mode=5 issues=57% — Parses Markdown into a syntax tree.
+- swiftlang/swift-markdown [active TOP] stars=3473 last_activity=2026-09-21 min_ios=unknown spm_version=0.9.0 swift_mode=5 issues=57% — Parses Markdown into a syntax tree.
 
 ## Reactive frameworks
 Native: Combine (iOS 13)
@@ -164,11 +164,11 @@ Native: Codable + JSONDecoder (Swift 4)
 
 ## Cryptography
 Native: CryptoKit (iOS 13)
-- krzyzanowskim/CryptoSwift [active TOP] stars=10580 last_activity=2026-04-22 min_ios=11 spm_version=1.10.0 swift_mode=5 issues=off — Crypto algorithms implemented in Swift.
+- krzyzanowskim/CryptoSwift [active TOP] stars=10579 last_activity=2026-04-22 min_ios=11 spm_version=1.10.0 swift_mode=5 issues=off — Crypto algorithms implemented in Swift.
 - apple/swift-crypto [active] stars=1752 last_activity=2026-12-17 min_ios=unknown spm_version=5.4.0 swift_mode=6 issues=94% — Open-source implementation of the CryptoKit API, including Linux.
 
 ## Protocol Buffers
-- apple/swift-protobuf [active TOP] stars=4981 last_activity=2026-12-16 min_ios=unknown spm_version=1.44.0 swift_mode=6 issues=94% — Protocol Buffers runtime and code generator for Swift.
+- apple/swift-protobuf [active TOP] stars=4982 last_activity=2026-12-16 min_ios=unknown spm_version=1.44.0 swift_mode=6 issues=94% — Protocol Buffers runtime and code generator for Swift.
 
 ## BDD test frameworks
 Native: Swift Testing (Xcode 16); XCTest
@@ -179,7 +179,7 @@ Native: Swift Testing #expect / #require (Xcode 16)
 - Quick/Nimble [slowing TOP] stars=4834 last_activity=2025-11-28 min_ios=13 spm_version=14.0.0 swift_mode=5 issues=1/1 — Matcher library for tests.
 
 ## Snapshot testing
-- pointfreeco/swift-snapshot-testing [active TOP] stars=4413 last_activity=2026-10-21 min_ios=13 spm_version=1.19.7 swift_mode=5 issues=19% — Snapshot testing for views and values.
+- pointfreeco/swift-snapshot-testing [active TOP] stars=4414 last_activity=2026-10-21 min_ios=13 spm_version=1.19.7 swift_mode=5 issues=19% — Snapshot testing for views and values.
 
 ## Value dumps & diffs
 - pointfreeco/swift-custom-dump [active TOP] stars=895 last_activity=2026-08-28 min_ios=15 spm_version=1.7.3 swift_mode=6 issues=2/2 — Dumps and diffs Swift values, for test failure messages.
@@ -188,16 +188,16 @@ Native: Swift Testing #expect / #require (Xcode 16)
 - pointfreeco/swift-concurrency-extras [active TOP] stars=497 last_activity=2026-10-14 min_ios=13 spm_version=1.4.3 swift_mode=6 issues=2/2 — Utilities for testing Swift concurrency code.
 
 ## Linting [tool]
-- realm/SwiftLint [active TOP] stars=19825 last_activity=2026-08-21 min_ios=unknown spm_version=0.65.1 swift_mode=5 issues=67% — Enforces Swift style and conventions.
+- realm/SwiftLint [active TOP] stars=19826 last_activity=2026-08-21 min_ios=unknown spm_version=0.65.1 swift_mode=5 issues=67% — Enforces Swift style and conventions.
 
 ## Formatting [tool]
 Native: xcrun swift-format (bundled with Xcode) (Xcode 16)
-- nicklockwood/SwiftFormat [active TOP] stars=8972 last_activity=2026-12-06 min_ios=unknown spm_version=0.64.8 swift_mode=5 issues=83% — Swift code formatter.
-- swiftlang/swift-format [active] stars=2973 last_activity=2026-09-16 min_ios=16 spm_version=604.0.0 swift_mode=5 issues=54% — Swift code formatter from the Swift project.
+- nicklockwood/SwiftFormat [active TOP] stars=8976 last_activity=2026-12-06 min_ios=unknown spm_version=0.64.8 swift_mode=5 issues=83% — Swift code formatter.
+- swiftlang/swift-format [active] stars=2974 last_activity=2026-09-16 min_ios=16 spm_version=604.0.0 swift_mode=5 issues=54% — Swift code formatter from the Swift project.
 
 ## Project generation [tool]
-- yonaskolb/XcodeGen [active TOP] stars=9046 last_activity=2026-12-10 min_ios=unknown spm_version=2.49.1 swift_mode=5 issues=74% — Generates an Xcode project from project.yml.
-- tuist/tuist [active] stars=5884 last_activity=2026-12-20 min_ios=unknown spm_version=4.220.1 swift_mode=6/5 issues=64% — Generates Xcode projects from Project.swift; also caching and build insights.
+- yonaskolb/XcodeGen [active TOP] stars=9048 last_activity=2026-12-10 min_ios=unknown spm_version=2.49.1 swift_mode=5 issues=74% — Generates an Xcode project from project.yml.
+- tuist/tuist [active] stars=5884 last_activity=2026-12-21 min_ios=unknown spm_version=4.220.1 swift_mode=6/5 issues=64% — Generates Xcode projects from Project.swift; also caching and build insights.
 
 ## Build log formatting [tool]
 - cpisciotta/xcbeautify [active TOP] stars=1567 last_activity=2026-04-04 min_ios=unknown spm_version=3.2.1 swift_mode=6 issues=0% — Formatter for xcodebuild output.
@@ -205,7 +205,7 @@ Native: xcrun swift-format (bundled with Xcode) (Xcode 16)
 ## View debugging [tool]
 Native: Xcode View Debugger (Debug View Hierarchy)
 - LookInsideApp/LookInside [active TOP] stars=406 last_activity=2026-11-19 min_ios=15 spm_version=3.2.0 swift_mode=5 issues=54% — Mac app to inspect views, layers, frames and properties of a running iOS or macOS app.
-- QMUI/LookinServer [inactive] stars=2873 last_activity=2024-04-06 min_ios=9 spm_version=1.2.8 swift_mode=5 issues=0/2 — iOS framework for the Lookin macOS app: inspect and modify views in a running app.
+- QMUI/LookinServer [inactive] stars=2872 last_activity=2024-04-06 min_ios=9 spm_version=1.2.8 swift_mode=5 issues=0/2 — iOS framework for the Lookin macOS app: inspect and modify views in a running app.
 - LookInsideApp/LookInside-Release [active] stars=10 last_activity=2026-11-19 min_ios=15 spm_version=1.2.0 swift_mode=ObjC/C issues=0/0 — LookInside server package for iOS apps (Swift Package Manager or CocoaPods).
 
 ## Resource code generation [tool]
@@ -215,39 +215,39 @@ Native: Generated asset symbols (ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMB
 
 ## Release & App Store Connect [tool]
 Native: xcodebuild archive / -exportArchive; Xcode Cloud
-- fastlane/fastlane [active TOP] stars=42679 last_activity=2026-12-11 min_ios=unknown spm_version=2.243.0 swift_mode=5 issues=88% — Automates signing, screenshots, builds and releases.
-- rorkai/App-Store-Connect-CLI [active] stars=8682 last_activity=2026-12-20 min_ios=unknown spm_version=unknown swift_mode=unknown issues=100% — CLI for App Store Connect: builds, TestFlight, metadata, submissions.
+- fastlane/fastlane [active TOP] stars=42682 last_activity=2026-12-11 min_ios=unknown spm_version=2.243.0 swift_mode=5 issues=88% — Automates signing, screenshots, builds and releases.
+- rorkai/App-Store-Connect-CLI [active] stars=8687 last_activity=2026-12-21 min_ios=unknown spm_version=unknown swift_mode=unknown issues=100% — CLI for App Store Connect: builds, TestFlight, metadata, submissions.
 
 ## Build & run MCP servers [tool]
 Native: xcrun mcpbridge (Xcode MCP server) (Xcode 26.3)
-- getsentry/MobileBuildMCP [active TOP] stars=6676 last_activity=2026-09-23 min_ios=unknown spm_version=unknown swift_mode=unknown issues=42% — MCP server and CLI to build, run, test, debug and scaffold iOS/macOS projects (formerly XcodeBuildMCP).
+- getsentry/MobileBuildMCP [active TOP] stars=6678 last_activity=2026-09-23 min_ios=unknown spm_version=unknown swift_mode=unknown issues=42% — MCP server and CLI to build, run, test, debug and scaffold iOS/macOS projects (formerly XcodeBuildMCP).
 
 ## Simulator & device UI automation [tool]
-- mobile-next/mobile-mcp [active TOP] stars=11482 last_activity=2026-12-17 min_ios=unknown spm_version=unknown swift_mode=unknown issues=71% — MCP server to drive iOS and Android simulators and devices.
-- callstack/agent-device [active] stars=5823 last_activity=2026-12-18 min_ios=unknown spm_version=unknown swift_mode=unknown issues=78% — CLI, MCP server and Node.js API to control mobile, web, TV and desktop apps on devices and simulators.
-- cameroncooke/AXe [active] stars=2473 last_activity=2026-12-13 min_ios=unknown spm_version=2.3.0 swift_mode=5 issues=93% — CLI for Simulator UI automation through accessibility APIs.
+- mobile-next/mobile-mcp [active TOP] stars=11489 last_activity=2026-12-17 min_ios=unknown spm_version=unknown swift_mode=unknown issues=71% — MCP server to drive iOS and Android simulators and devices.
+- callstack/agent-device [active] stars=5833 last_activity=2026-12-18 min_ios=unknown spm_version=unknown swift_mode=unknown issues=78% — CLI, MCP server and Node.js API to control mobile, web, TV and desktop apps on devices and simulators.
+- cameroncooke/AXe [active] stars=2477 last_activity=2026-12-13 min_ios=unknown spm_version=2.3.0 swift_mode=5 issues=93% — CLI for Simulator UI automation through accessibility APIs.
 - joshuayoes/ios-simulator-mcp [active] stars=2247 last_activity=2026-11-10 min_ios=unknown spm_version=unknown swift_mode=unknown issues=78% — MCP server to tap, type and inspect UI in the iOS Simulator.
-- lycorp-jp/sim-use [active] stars=1600 last_activity=2026-11-19 min_ios=unknown spm_version=0.16.1 swift_mode=5 issues=52% — CLI for AI agents to read and act on iOS Simulator, Android emulator/device and physical iPhone screens.
+- lycorp-jp/sim-use [active] stars=1601 last_activity=2026-11-19 min_ios=unknown spm_version=0.16.1 swift_mode=5 issues=52% — CLI for AI agents to read and act on iOS Simulator, Android emulator/device and physical iPhone screens.
 
 ## Apple docs for agents [tool]
 - kimsungwhee/apple-docs-mcp [slowing TOP] stars=1394 last_activity=2025-09-15 min_ios=unknown spm_version=unknown swift_mode=unknown issues=0% — MCP server to search Apple developer documentation.
 - NSHipster/sosumi.ai [active] stars=506 last_activity=2026-12-14 min_ios=unknown spm_version=unknown swift_mode=unknown issues=96% — Serves Apple developer docs as Markdown for AI tools.
 
 ## SwiftUI skills [tool]
-- twostraws/SwiftUI-Agent-Skill [active TOP] stars=6801 last_activity=2026-10-09 min_ios=unknown spm_version=unknown swift_mode=unknown issues=59% — SwiftUI agent skill.
-- AvdLee/SwiftUI-Agent-Skill [active] stars=3988 last_activity=2026-12-14 min_ios=unknown spm_version=unknown swift_mode=unknown issues=63% — SwiftUI agent skill.
+- twostraws/SwiftUI-Agent-Skill [active TOP] stars=6804 last_activity=2026-10-09 min_ios=unknown spm_version=unknown swift_mode=unknown issues=59% — SwiftUI agent skill.
+- AvdLee/SwiftUI-Agent-Skill [active] stars=3990 last_activity=2026-12-14 min_ios=unknown spm_version=unknown swift_mode=unknown issues=63% — SwiftUI agent skill.
 
 ## Swift Concurrency skills [tool]
-- AvdLee/Swift-Concurrency-Agent-Skill [active TOP] stars=1743 last_activity=2026-12-14 min_ios=unknown spm_version=unknown swift_mode=unknown issues=36% — Swift Concurrency agent skill.
+- AvdLee/Swift-Concurrency-Agent-Skill [active TOP] stars=1744 last_activity=2026-12-14 min_ios=unknown spm_version=unknown swift_mode=unknown issues=36% — Swift Concurrency agent skill.
 
 ## Simulator skills [tool]
 - conorluddy/ios-simulator-skill [active TOP] stars=1370 last_activity=2026-11-05 min_ios=unknown spm_version=unknown swift_mode=unknown issues=75% — Agent skill for building, running and inspecting apps in the Simulator.
 
 ## Release skills [tool]
-- rorkai/app-store-connect-cli-skills [active TOP] stars=1197 last_activity=2026-12-18 min_ios=unknown spm_version=unknown swift_mode=unknown issues=100% — Agent skills for releasing with the asc CLI.
+- rorkai/app-store-connect-cli-skills [active TOP] stars=1198 last_activity=2026-12-18 min_ios=unknown spm_version=unknown swift_mode=unknown issues=100% — Agent skills for releasing with the asc CLI.
 
 ## Skill indexes [tool]
-- twostraws/Swift-Agent-Skills [active TOP] stars=3157 last_activity=2026-11-25 min_ios=unknown spm_version=unknown swift_mode=unknown issues=0/2 — Index of Swift agent skills, grouped by framework.
+- twostraws/Swift-Agent-Skills [active TOP] stars=3159 last_activity=2026-11-25 min_ios=unknown spm_version=unknown swift_mode=unknown issues=0/2 — Index of Swift agent skills, grouped by framework.
 
 ## AGENTS.md templates [tool]
-- twostraws/SwiftAgents [active TOP] stars=1495 last_activity=2026-03-05 min_ios=unknown spm_version=unknown swift_mode=unknown issues=1/2 — AGENTS.md file for Swift and SwiftUI projects.
+- twostraws/SwiftAgents [active TOP] stars=1496 last_activity=2026-03-05 min_ios=unknown spm_version=unknown swift_mode=unknown issues=1/2 — AGENTS.md file for Swift and SwiftUI projects.

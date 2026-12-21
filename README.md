@@ -232,7 +232,7 @@ Apple native: `Sign in with Apple (AuthenticationServices)` (iOS 13) · `Passkey
 
 | | Library | Stars | Release | Last commit | Min iOS | Swift tools | Swift mode | Issue replies | What it does |
 |:-:|---|--:|---|---|---|---|---|--:|---|
-| 🟢 | [GoogleSignIn-iOS](https://github.com/google/GoogleSignIn-iOS) | 767 | 2026-10 | 2026-12 | 15 | 6.0 | 6 | 75% | Sign in with Google. |
+| 🟢 | [GoogleSignIn-iOS](https://github.com/google/GoogleSignIn-iOS) | 766 | 2026-10 | 2026-12 | 15 | 6.0 | 6 | 75% | Sign in with Google. |
 | 🟢 | [Auth0.swift](https://github.com/auth0/Auth0.swift) | 468 | 2026-11 | 2026-12 | 15 | 6.0 | 6 | 85% | Auth0 authentication SDK. |
 
 ### Backend as a service
